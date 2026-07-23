@@ -6,8 +6,8 @@ import { Link } from "react-router";
 function App() {
   return (
     <>
-      <div className="w-300 h-fit mx-auto">
-        
+      <div className="lg:w-300 w-full p-2 h-fit mx-auto">
+
         <Navbar />
 
         <div id="home" className="w-full h-[calc(100vh-68px)] flex flex-col items-center justify-center relative">
@@ -64,8 +64,8 @@ function App() {
             <img src={Logo} alt="logo" className="w-20"/>
           </div>
           <ul className="mx-6 flex gap-3">
-            <li><a className="underline">Donation</a></li>
-            <li><a className="underline">Privacy</a></li>
+            <li><a className="underline cursor-pointer text-gray-600 hover:text-black duration-200">Donation</a></li>
+            <li><a className="underline cursor-pointer text-gray-600 hover:text-black duration-200">Privacy</a></li>
           </ul>
         </div>
         <div className="w-full text-center">
