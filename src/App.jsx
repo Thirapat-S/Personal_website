@@ -6,7 +6,7 @@ import { Link } from "react-router";
 function App() {
   return (
     <>
-      <div className="lg:w-300 md:w-200 w-full p-2 h-fit md:mx-auto">
+      <div className="lg:w-300 md:w-180 w-full p-2 h-fit md:mx-auto">
 
         <Navbar />
 
