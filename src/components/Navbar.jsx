@@ -13,9 +13,13 @@ function Navbar() {
                 <li><a href="#home" className='text-[20px]'>Home</a></li>
                 <li><a href="#about" className='text-[20px]'>About</a></li>
             </ul>
-            <button className="group hover:bg-black w-12.5 h-12.5 border-2 rounded-full flex justify-center items-center cursor-pointer duration-200">
+            <a 
+                className="group hover:bg-black w-12.5 h-12.5 border-2 rounded-full flex justify-center items-center cursor-pointer duration-200"
+                href="https://buymeacoffee.com/tonpalm"
+                target='_blank'
+            >
                 <box-icon name="coffee" className="w-10 h-10 group-hover:fill-white" ></box-icon>
-            </button>
+            </a>
         </div>
     </nav>
   )
