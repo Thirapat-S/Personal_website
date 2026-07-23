@@ -6,15 +6,15 @@ import { Link } from "react-router";
 function App() {
   return (
     <>
-      <div className="lg:w-300 w-full p-2 h-fit mx-auto">
+      <div className="lg:w-300 md:w-200 w-full p-2 h-fit md:mx-auto">
 
         <Navbar />
 
         <div id="home" className="w-full h-[calc(100vh-68px)] flex flex-col items-center justify-center relative">
 
           <div className="top w-fit">
-            <h1 className="text-7xl text-center">Personal website</h1>
-            <div className="sup-text text-center flex justify-between font-light text-xl">
+            <h1 className="text-7xl text-center w-70 lg:w-full">Personal website</h1>
+            <div className="sup-text text-center flex justify-between font-light text-xl mt-2">
               <p>Thirapat Sisan</p>
               <p>2026</p>
             </div>

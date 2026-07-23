@@ -21,7 +21,7 @@ function Navbar() {
             <div className="start">
                 <img src={Logo} alt="Logo" className='w-17'/>
             </div>
-            <div className="lg:flex end hidden gap-9 items-center">
+            <div className="md:flex end hidden gap-9 items-center">
                 <ul className='flex items-center justify-center gap-4'>
                     <li><a href="#home" className='text-[20px]'>Home</a></li>
                     <li><a href="#about" className='text-[20px]'>About</a></li>
@@ -35,7 +35,7 @@ function Navbar() {
                 </a>
             </div>
             <button 
-                className="group lg:hidden active:bg-black rounded flex items-center justify-center"
+                className="group md:hidden active:bg-black rounded flex items-center justify-center"
                 onClick={() => {setPopup(!popup)}}
             >
                 <box-icon name="list-ul" size="md" className="group-active:fill-white"></box-icon>
