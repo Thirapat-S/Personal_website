@@ -6,7 +6,7 @@ import Footer from '../components/Footer'
 function Layout() {
   return (
     <div className="">
-        <div className='lg:w-300 md:w-160 w-full p-2 h-fit md:mx-auto'>
+        <div className='lg:w-400 md:w-160 w-full p-2 h-fit md:mx-auto'>
             <Navbar />
             <Outlet />
         </div>

@@ -43,9 +43,9 @@ function Navbar() {
             </button>
             <div className={`absolute border-gray-100 -bottom-35 right-3 w-40 bg-white z-20 rounded-md border ${popup ? "block": "hidden"}`}>
                 <ul className='flex flex-col'>
-                    <li className='flex'><Link to="#home" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>Home</Link></li>
+                    <li className='flex'><Link to="/" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>Home</Link></li>
                     <hr />
-                    <li className='flex'><Link to="#about" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>About</Link></li>
+                    <li className='flex'><a href="#about" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>About</a></li>
                     <hr />
                     <li className='flex'>
                         <Link
