@@ -5,13 +5,13 @@ import Footer from '../components/Footer'
 
 function Layout() {
   return (
-    <>
-        <div className='lg:w-300 md:w-180 w-full p-2 h-screen md:mx-auto'>
+    <div className="">
+        <div className='lg:w-190 md:w-160 w-full p-2 h-fit md:mx-auto'>
             <Navbar />
             <Outlet />
         </div>
         <Footer />
-    </>
+    </div>
 
   )
 }

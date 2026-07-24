@@ -25,7 +25,7 @@ function Home() {
             </a>
 
         </div>
-        <div className="md:w-140 w-fit flex flex-col items-center justify-center mx-auto h-screen md:p-0 p-2">
+        <div className="md:w-140 w-fit flex flex-col items-center justify-center mx-auto mt-30 h-screen md:p-0 p-2">
 
             <div className="about-content w-fit">
                 <h1 className="font-bold md:text-4xl text-2xl my-2">About me</h1>
@@ -48,12 +48,12 @@ function Home() {
                 <h1 className="font-bold md:text-4xl text-2xl my-2">Contact</h1>
                 <ul>
                     <li className="flex gap-2 items-center">
-                    <box-icon name="phone"/>
-                    <span>092-906-6064</span>
+                        <box-icon name="phone"/>
+                        <span>092-906-6064</span>
                     </li>
                     <li className="flex gap-2 items-center">
-                    <box-icon name="envelope"/>
-                    <span>tonpalm.workspace@gmail.com</span>
+                        <box-icon name="envelope"/>
+                        <span>tonpalm.workspace@gmail.com</span>
                     </li>
                 </ul>
             </div>
