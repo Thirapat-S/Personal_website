@@ -10,7 +10,7 @@ function App() {
 
         <Navbar />
 
-        <div id="home" className="w-full lg:h-[calc(100vh-68px)] flex flex-col items-center justify-center relative">
+        <div id="home" className="w-full lg:h-fit my-10 flex flex-col items-center justify-center relative">
 
           <div className="top w-fit">
             <h1 className="text-7xl text-center w-70 lg:w-full">Personal website</h1>
@@ -21,10 +21,10 @@ function App() {
           </div>
 
           <div className="avatar mt-4">
-            <img src={Pig} alt="pig" className="md:w-[50%]"/>
+            <img src={Pig} alt="pig" className="md:w-100 w-90"/>
           </div>
 
-          <a href="#about" className="absolute lg:bottom-2 bottom-0 animate-bounce cursor-pointer right-0">
+          <a href="#about" className="absolute lg:bottom-2 -bottom-20 animate-bounce cursor-pointer md:right-10 right-1/2 translate-x-1/2 translate-y-1/2">
             <box-icon name='down-arrow-circle' size="md"/>
           </a>
 
