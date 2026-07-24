@@ -10,7 +10,7 @@ function App() {
 
         <Navbar />
 
-        <div id="home" className="w-full h-[calc(100vh-68px)] flex flex-col items-center justify-center relative">
+        <div id="home" className="w-full lg:h-[calc(100vh-68px)] flex flex-col items-center justify-center relative">
 
           <div className="top w-fit">
             <h1 className="text-7xl text-center w-70 lg:w-full">Personal website</h1>
@@ -21,27 +21,35 @@ function App() {
           </div>
 
           <div className="avatar mt-4">
-            <img src={Pig} alt="pig" className="w-142.25"/>
+            <img src={Pig} alt="pig" className="md:w-142.25 w-100"/>
           </div>
 
-          <a href="#about" className="absolute bottom-0 animate-bounce cursor-pointer right-0">
-            <box-icon name='down-arrow-circle' size="lg"/>
+          <a href="#about" className="absolute lg:bottom-2 bottom-0 animate-bounce cursor-pointer right-0">
+            <box-icon name='down-arrow-circle' size="md"/>
           </a>
 
         </div>
-        <div className="w-130 flex flex-col items-center justify-center mx-auto h-screen">
+        <div className="md:w-140 w-fit flex flex-col items-center justify-center mx-auto h-screen md:p-0 p-2">
 
-          <div className="about-content">
-            <h1 className="font-bold text-4xl my-2">About me</h1>
-            <p className="text-xl">
-              I'm Tonpalm, a first-year Computer Engineering student at SUT <br /> who's into both hardware and software.<br /><br />
-              Right now my toolkit includes Python, C, Java, and JavaScript,<br /> plus HTML/CSS for building web stuff like this site.<br /><br />
-              Still early days, but I'm having fun figuring out <br /> how things work — from the metal up to the browser
+          <div className="about-content w-fit">
+            <h1 className="font-bold md:text-4xl text-2xl my-2">About me</h1>
+            <p className="md:text-xl md:text-black text-gray-500 text-[16px] leading-relaxed space-y-4 wrap-break-word w-fit">
+              I'm Tonpalm, a first-year Computer Engineering student at SUT who's into both hardware and software.
+
+              <br />
+              <br />
+
+              Right now my toolkit includes Python, C, Java, and JavaScript, plus HTML/CSS for building web stuff like this site.
+              
+              <br />
+              <br />
+              
+              Still early days, but I'm having fun figuring out how things work — from the metal up to the browser
             </p>
           </div>
 
           <div className="contact-content mt-10 self-start">
-            <h1 className="font-bold text-4xl my-2">Contact</h1>
+            <h1 className="font-bold md:text-4xl text-2xl my-2">Contact</h1>
             <ul>
               <li className="flex gap-2 items-center">
                 <box-icon name="phone"/>
@@ -58,18 +66,18 @@ function App() {
         </div>
       </div>
 
-      <footer className="w-full h-15 p-2 border-t-2 border-gray-100">
+      <footer className="w-full h-fit p-2 border-t-2 border-gray-100">
         <div className="main-content flex items-center">
           <div className="start">
-            <img src={Logo} alt="logo" className="w-20"/>
+            <img src={Logo} alt="logo" className="md:w-20 w-6"/>
           </div>
-          <ul className="mx-6 flex gap-3">
+          <ul className="mx-6 flex gap-3 md:text-lg text-[13px]">
             <li><a className="underline cursor-pointer text-gray-600 hover:text-black duration-200">Donation</a></li>
             <li><a className="underline cursor-pointer text-gray-600 hover:text-black duration-200">Privacy</a></li>
           </ul>
         </div>
-        <div className="w-full text-center">
-          <h4 className="">© 2026 Thirapat S.</h4>
+        <div className="w-full text-center mt-2">
+          <h4 className="md:text-xl text-[13px]">© 2026 Thirapat S.</h4>
         </div>
       </footer>
 
