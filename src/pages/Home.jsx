@@ -17,7 +17,7 @@ function Home() {
             </div>
 
             <div className="avatar mt-4">
-                <img src={Pig} alt="pig" className="md:w-100 w-90"/>
+                <img src={Pig} alt="pig" className="lg:w-150 md:w-100 w-90"/>
             </div>
 
             <a href="#about" className="absolute lg:bottom-2 -bottom-20 animate-bounce cursor-pointer md:right-10 right-1/2 translate-x-1/2 translate-y-1/2">

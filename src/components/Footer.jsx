@@ -14,6 +14,8 @@ function Footer() {
                 <li>
                     <Link 
                         className="underline cursor-pointer text-gray-600 hover:text-black duration-200"
+                        to="https://buymeacoffee.com/tonpalm"
+                        target='_blank'
                     >Donation</Link>
                 </li>
                 <li>

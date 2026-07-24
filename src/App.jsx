@@ -1,6 +1,6 @@
 import { BrowserRouter, Link, Route, Routes } from "react-router";
 import Layout from "./layouts/Layout";
-import Home from "./Pages/Home";
+import Home from "./pages/Home";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 
 function App() {

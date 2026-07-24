@@ -25,7 +25,7 @@ function Navbar() {
             <div className="md:flex end hidden gap-9 items-center">
                 <ul className='flex items-center justify-center gap-4'>
                     <li><Link to="/" className='text-[20px]'>Home</Link></li>
-                    <li><Link to="/#about" className='text-[20px]'>About</Link></li>
+                    <li><a href="#about" className='text-[20px]'>About</a></li>
                 </ul>
                 <Link
                     className="group hover:bg-black w-12.5 h-12.5 border-2 rounded-full flex justify-center items-center cursor-pointer duration-200"
