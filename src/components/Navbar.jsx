@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import Logo from '../assets/logo.svg';
 import 'boxicons'
+import { Link } from 'react-router';
 
 function Navbar() {
 
@@ -23,16 +24,16 @@ function Navbar() {
             </div>
             <div className="md:flex end hidden gap-9 items-center">
                 <ul className='flex items-center justify-center gap-4'>
-                    <li><a href="#home" className='text-[20px]'>Home</a></li>
+                    <li><Link to="/" className='text-[20px]'>Home</Link></li>
                     <li><a href="#about" className='text-[20px]'>About</a></li>
                 </ul>
-                <a 
+                <Link
                     className="group hover:bg-black w-12.5 h-12.5 border-2 rounded-full flex justify-center items-center cursor-pointer duration-200"
-                    href="https://buymeacoffee.com/tonpalm"
+                    to="https://buymeacoffee.com/tonpalm"
                     target='_blank'
                 >
                     <box-icon name="coffee" className="w-10 h-10 group-hover:fill-white" ></box-icon>
-                </a>
+                </Link>
             </div>
             <button 
                 className="group md:hidden active:bg-black rounded flex items-center justify-center"
@@ -42,18 +43,18 @@ function Navbar() {
             </button>
             <div className={`absolute border-gray-100 -bottom-35 right-3 w-40 bg-white z-20 rounded-md border ${popup ? "block": "hidden"}`}>
                 <ul className='flex flex-col'>
-                    <li className='flex'><a href="#home" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>Home</a></li>
+                    <li className='flex'><Link to="#home" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>Home</Link></li>
                     <hr />
-                    <li className='flex'><a href="#about" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>About</a></li>
+                    <li className='flex'><Link to="#about" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>About</Link></li>
                     <hr />
                     <li className='flex'>
-                        <a 
+                        <Link
                             className="group w-full flex items-center justify-center hover:bg-black py-2 duration-200 active:bg-white"
-                            href="https://buymeacoffee.com/tonpalm"
+                            to="https://buymeacoffee.com/tonpalm"
                             target='_blank'
                         >
                             <box-icon name="coffee" className="group-hover:fill-white active:fill-black" size="md" ></box-icon>
-                        </a>
+                        </Link>
                     </li>
                 </ul>
             </div>
