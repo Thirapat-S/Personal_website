@@ -66,10 +66,10 @@ function App() {
         </div>
       </div>
 
-      <footer className="w-full h-fit p-2 border-t-2 border-gray-100">
+      <footer className="w-full h-fit p-1 border-t-2 border-gray-100">
         <div className="main-content flex items-center">
           <div className="start">
-            <img src={Logo} alt="logo" className="md:w-20 w-6"/>
+            <img src={Logo} alt="logo" className="md:w-16 w-6"/>
           </div>
           <ul className="mx-6 flex gap-3 md:text-lg text-[13px]">
             <li><a className="underline cursor-pointer text-gray-600 hover:text-black duration-200">Donation</a></li>
