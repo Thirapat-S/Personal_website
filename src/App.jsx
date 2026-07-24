@@ -21,7 +21,7 @@ function App() {
           </div>
 
           <div className="avatar mt-4">
-            <img src={Pig} alt="pig" className="md:w-142.25 w-100"/>
+            <img src={Pig} alt="pig" className="md:w-[50%]"/>
           </div>
 
           <a href="#about" className="absolute lg:bottom-2 bottom-0 animate-bounce cursor-pointer right-0">
