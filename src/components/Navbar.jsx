@@ -17,7 +17,7 @@ function Navbar() {
     }, []);
 
     return (
-        <nav id="navbar" className='flex justify-between items-center relative'>
+        <nav id="navbar" className='flex justify-between items-center relative w-full'>
             <div className="start">
                 <img src={Logo} alt="Logo" className='w-17'/>
             </div>
