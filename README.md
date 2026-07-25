@@ -25,7 +25,7 @@ A modern personal portfolio built with **React** and **Vite** to showcase who I 
 ### Clone the repository
 
 ```bash
-git clone https://github.com/PDevLab/Personal_website
+git clone https://github.com/Thirapat-S/Personal_website
 ```
 
 ### Install dependencies
