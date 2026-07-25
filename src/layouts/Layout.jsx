@@ -5,8 +5,8 @@ import Footer from '../components/Footer'
 
 function Layout() {
   return (
-    <div className="">
-        <div className='lg:w-400 md:w-160 w-full p-2 h-fit md:mx-auto'>
+    <div className="flex flex-col min-h-screen">
+        <div className='lg:w-400 md:w-160 w-full p-2 h-fit md:mx-auto grow'>
             <Navbar />
             <Outlet />
         </div>

@@ -112,7 +112,7 @@ function Home() {
                         }
                     </ul>
                 </div>
-
+                
                 <div id="about" ></div>
             </div>
         </>
