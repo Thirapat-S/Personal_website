@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import Logo from '../assets/logo.svg';
 import 'boxicons'
 import { Link } from 'react-router';
+import { SiBuymeacoffee } from 'react-icons/si';
 
 function Navbar() {
 
@@ -39,7 +40,7 @@ function Navbar() {
                     to="https://buymeacoffee.com/tonpalm"
                     target='_blank'
                 >
-                    <box-icon name="coffee" className="w-10 h-10 group-hover:fill-white" ></box-icon>
+                    <SiBuymeacoffee className="group-hover:fill-white w-8 h-8"></SiBuymeacoffee>
                 </Link>
             </div>
             <button 
@@ -63,7 +64,7 @@ function Navbar() {
                     <hr />
 
                     <li className='flex'>
-                        <Link to="/projects" className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>Project</Link>
+                        <Link to="/projects " className='w-full py-2 text-center hover:bg-gray-200 active:bg-gray-400'>Project</Link>
                     </li>
 
                     <hr />

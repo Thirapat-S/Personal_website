@@ -3,37 +3,13 @@ import Pig from "../assets/pig.svg"
 import Logo from '../assets/logo.svg';
 import { Link } from "react-router";
 import Footer from "../components/Footer";
+import SocialLinks from "../components/SocialLinks";
+import { IoMailSharp } from "react-icons/io5";
+import { BsFillArrowDownCircleFill } from "react-icons/bs";
 
 function Home() {
 
     const email = "tonpalm.workspace" + "@" + "gmail.com";
-
-    const social_links = [
-        {
-            id: 1,
-            icon: "github",
-            url: "https://github.com/Thirapat-S",
-            label: "Thirapat-S"
-        },
-        {
-            id: 2,
-            icon: "facebook-square",
-            url: "https://www.facebook.com/tonpalm.thirapat/",
-            label: "Tonpalm Thirapat"
-        },
-        {
-            id: 3,
-            icon: "instagram",
-            url: "https://www.instagram.com/pmm_palm/",
-            label: "pmm_palm"
-        },
-        {
-            id: 4,
-            icon: "linkedin-square",
-            url: "https://www.linkedin.com/in/thirapat-sisan-318560424/",
-            label: "Thirapat Sisan"
-        }
-    ]
 
     return (
         <>
@@ -54,7 +30,7 @@ function Home() {
                 </div>
 
                 <a href="#about" className="absolute lg:bottom-2 -bottom-20 animate-bounce cursor-pointer md:right-10 right-1/2 translate-x-1/2 translate-y-1/2">
-                    <box-icon name='down-arrow-circle' size="md"/>
+                    <BsFillArrowDownCircleFill size={40}/>
                 </a>
 
             </div>
@@ -85,7 +61,7 @@ function Home() {
                                 className="flex items-center py-2 px-1 gap-2 cursor-pointer group hover:bg-gray-200 rounded w-full group active:bg-black"
                                 to={`mailto:${email}`}
                             >
-                                <box-icon name="envelope" className="group-active:fill-white"></box-icon>
+                                <IoMailSharp className="group-active:fill-white" size={30} />
                                 <span className="group-active:text-white">{email}</span> 
                             </Link>
                         </li>
@@ -94,23 +70,7 @@ function Home() {
 
                 <div className="social-links mt-10 self-start w-full">
                     <h1 className="font-bold md:text-4xl text-2xl my-2">Social Links</h1>
-                    <ul className="flex flex-col gap-2">
-                        {
-                            social_links.map((social) => (
-                                <li key={social.id}>
-                                    <Link 
-                                        className="flex items-center py-2 px-1 gap-2 cursor-pointer group hover:bg-gray-200 rounded group active:bg-black"
-                                        to={social.url}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <box-icon type="logo" name={social.icon} className="group-active:fill-white"></box-icon>
-                                        <span className="group-active:text-white">{social.label}</span>
-                                    </Link>
-                                </li>
-                            ))
-                        }
-                    </ul>
+                    <SocialLinks />
                 </div>
                 
                 <div id="about" ></div>
