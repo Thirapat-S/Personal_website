@@ -6,7 +6,9 @@ import { Link } from 'react-router';
 function Projects() {
 
     const {projects, loading, error} = useProjects();
-    console.log(projects);
+    if (import.meta.env.DEV) {
+        console.log(projects);
+    }
 
     const statusColor = {
         planning: {
