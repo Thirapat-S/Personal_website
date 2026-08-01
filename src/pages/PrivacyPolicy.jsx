@@ -1,5 +1,5 @@
 import React from 'react'
-import 'boxicons'
+import { BiChevronLeft } from "react-icons/bi";
 import { Link } from 'react-router'
 
 function PrivacyPolicy() {
@@ -8,7 +8,7 @@ function PrivacyPolicy() {
         {/* top */}
         <div className="flex md:items-baseline md:flex-row flex-col border-t-2 border-b-2 border-gray-100 py-2">
             <Link to="/" className="flex items-center cursor-pointer">
-                <box-icon type='solid' name='chevron-left'className="fill-blue-800"></box-icon>
+                <BiChevronLeft className="fill-blue-800" />
                 <span className="md:text-xl text-[16px] text-blue-800">Back</span>
             </Link>
             <h1 className="font-bold md:text-2xl text-[20px] ml-6">Privacy Policy</h1>

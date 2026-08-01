@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import Logo from '../assets/logo.svg';
-import 'boxicons'
+import { BiListUl } from 'react-icons/bi';
 import { Link } from 'react-router';
 import { SiBuymeacoffee } from 'react-icons/si';
 
@@ -47,7 +47,7 @@ function Navbar() {
                 className="group md:hidden active:bg-black rounded flex items-center justify-center"
                 onClick={() => {setPopup(!popup)}}
             >
-                <box-icon name="list-ul" size="md" className="group-active:fill-white"></box-icon>
+                <BiListUl className="group-active:fill-white w-5 h-5" />
             </button>
             <div className={`absolute border-gray-100 -bottom-35 right-3 w-40 bg-white z-20 rounded-md border ${popup ? "block": "hidden"}`}>
                 <ul className='flex flex-col'>

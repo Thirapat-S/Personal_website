@@ -4,9 +4,9 @@ import AdminProjectTable from '../../components/AdminProjectTable';
 
 function AdminProjectManagement() {
 
-    const { projects, loading, error } = useOutletContext();
+    const { data, loading, error } = useOutletContext();
     if (import.meta.env.DEV) {
-        console.log("projects", projects);
+        console.log("data", data);
     }
 
     return (
@@ -14,16 +14,16 @@ function AdminProjectManagement() {
             <div className="flex justify-between items-center">
                 <div className="start">
                     <h1 className="text-4xl">Projects</h1>
-                    <span className="text-gray-400">All {projects.length} projects</span>
+                    <span className="text-gray-400">All {data.length} projects</span>
                 </div>
                 <div className="end">
-                    <Link className="bg-black text-white text-2xl py-2 px-3 rounded-md cursor-pointer hover:bg-gray-900">
+                    <Link className="bg-black text-white text-[17px] py-2 px-3 rounded-md cursor-pointer hover:bg-gray-900">
                         Add Project
                     </Link>
                 </div>
             </div>
 
-            <AdminProjectTable projects={projects}/>
+            <AdminProjectTable projects={data}/>
 
         </div>
     )

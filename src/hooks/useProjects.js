@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
-import { collection, doc, getDocs, orderBy, query } from "firebase/firestore";
+import { collection, doc, getDoc, getDocs, orderBy, query } from "firebase/firestore";
 import { db } from "../services/firebase";
 
 export function useProjects() {
-    const [projects, setProjects] = useState([]);
+    const [data, setData] = useState([]);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
 
@@ -19,7 +19,7 @@ export function useProjects() {
                     ...doc.data(),
                 }));
 
-                setProjects(projectData);
+                setData(projectData);
             } catch (err) {
                 setError(err.message);
             } finally {
@@ -30,5 +30,33 @@ export function useProjects() {
         fetchProject();
     }, []);
 
-    return {projects, loading, error};
+    return {data, loading, error};
+}
+
+export function useProject(projectId) {
+    const [data, setData] = useState(null);
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState(null);
+
+    useEffect(() => {
+        if (!projectId) return;
+
+        async function fetchProject() {
+            setLoading(true);
+            try {
+                const snap = await getDoc(doc(db, "projects", projectId));
+                if (snap.exists()) {
+                    setData({ id:snap.id, ...snap.data() });
+                } else {
+                    setError("Project not found");
+                }
+            } catch (err) {
+                setError(err.message);
+            } finally {
+                setLoading(false);
+            }
+        }
+
+        fetchProject();
+    }, [projectId]); 
 }

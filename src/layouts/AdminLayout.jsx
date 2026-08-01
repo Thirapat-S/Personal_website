@@ -7,14 +7,14 @@ function AdminLayout() {
 
   const projectData = useProjects();
   if (import.meta.env.DEV) {
-    console.log(projectData.projects);
+    console.log(projectData.data);
   }
 
   return (
     <div className="grid grid-cols-[300px_1fr] min-h-screen">
         <AdminSidebar />
         <main>
-            <Outlet context={projectData}/>   
+            <Outlet context={projectData}/>
         </main>
     </div>
   )
