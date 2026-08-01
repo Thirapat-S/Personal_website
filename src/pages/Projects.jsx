@@ -2,43 +2,13 @@ import React from 'react';
 import { useProjects } from '../hooks/useProjects';
 import "boxicons";
 import { Link } from 'react-router';
+import { statusBadge } from '../utils/uiUtils';
 
 function Projects() {
 
     const {projects, loading, error} = useProjects();
     if (import.meta.env.DEV) {
         console.log(projects);
-    }
-
-    const statusColor = {
-        planning: {
-            bg: "bg-gray-100",
-            text: "text-gray-600",
-            border: "border-gray-300",
-            label: "Planning"
-        },
-        "in-progress": {
-            bg: "bg-yellow-100",
-            text: "text-yellow-700",
-            border: "border-yellow-300",
-            label: "In Progress"
-        },
-        completed: {
-            bg: "bg-green-100",
-            text: "text-green-700",
-            border: "border-green-300",
-            label: "Completed"
-        }
-    };
-
-    function statusBadge({ status }) {
-        const color = statusColor[status] || statusColor.planning;
-
-        return (
-            <span className={`px-3 py-1 rounded text-xl font-medium border ${color.bg} ${color.text} ${color.border}`}>
-                {color.label}
-            </span>
-        )
     }
 
     if (loading) return (
