@@ -35,7 +35,7 @@ export function useProjects() {
 
 export function useProject(projectId) {
     const [data, setData] = useState(null);
-    const [loading, setLoading] = useState(false);
+    const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
 
     useEffect(() => {
@@ -59,4 +59,6 @@ export function useProject(projectId) {
 
         fetchProject();
     }, [projectId]); 
+
+    return {data, loading, error};
 }
