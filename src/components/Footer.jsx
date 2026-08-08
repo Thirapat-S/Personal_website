@@ -8,7 +8,7 @@ function Footer() {
 
     return (
         <footer className="w-full h-fit p-1 border-gray-100 relative overflow-hidden">
-            <div className="main-content flex gap-10 m-3 h-60">
+            <div className="main-content flex md:flex-row flex-col gap-10 m-3 min-h-60">
                 <div className="start">
                     <img src={Logo} alt="logo" className="md:w-16 w-6"/>
                 </div>
@@ -30,6 +30,7 @@ function Footer() {
                             >
                                 About
                             </Link>
+                        </li>
                         <li>
                             <Link
                                 className='cursor-pointer text-gray-800 hover:underline'
@@ -37,7 +38,6 @@ function Footer() {
                             >
                                 Projects
                             </Link>
-                        </li>
                         </li>
                     </ul>
                 </div>
@@ -89,7 +89,7 @@ function Footer() {
                 </ul>
                 <Link to="/privacy">Privacy & Policy</Link>
             </div>
-            <span className='absolute text-[250px] font-bold -bottom-30 -z-10 left-1/2 -translate-x-1/2 opacity-10'>Tonpalm</span>
+            <span className='absolute md:text-[250px] text-9xl font-bold md:-bottom-30 -bottom-10 -z-10 left-1/2 -translate-x-1/2 opacity-10'>Tonpalm</span>
         </footer>
     )
 }
