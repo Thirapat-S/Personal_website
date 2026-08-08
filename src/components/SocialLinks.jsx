@@ -3,14 +3,14 @@ import { SiGithub, SiFacebook, SiInstagram } from 'react-icons/si'
 import { BiLogoLinkedinSquare } from 'react-icons/bi'
 import { Link } from 'react-router';
 
-const iconMap = {
+export const iconMap = {
     "github": SiGithub,
     "facebook": SiFacebook,
     "instagram": SiInstagram,
     "linkedin-square": BiLogoLinkedinSquare
 };
 
-const social_links = [
+export const social_links = [
     {
         id: 1,
         icon: "github",
